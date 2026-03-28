@@ -3,7 +3,7 @@ using Projects;
 var builder = DistributedApplication.CreateBuilder(args);
 
 var pgUser = builder.AddParameter("pg-user");
-var pgPassword = builder.AddParameter("pg-password");
+var pgPassword = builder.AddParameter("pg-password", secret: true);
 
 var postgres = builder.AddPostgres("postgres", pgUser, pgPassword)
     .WithLifetime(ContainerLifetime.Persistent)
