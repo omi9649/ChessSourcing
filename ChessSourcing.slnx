@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/Api/">
+    <Project Path="Api/ChessSourcing.Api/ChessSourcing.Api.csproj" />
+  </Folder>
+  <Folder Name="/AppHost/">
+    <Project Path="AppHost/ChessSourcing.AppHost/ChessSourcing.AppHost.csproj" />
+    <Project Path="AppHost/ChessSourcing.ServiceDefaults/ChessSourcing.ServiceDefaults.csproj" />
+  </Folder>
+  <Folder Name="/Common/">
+    <Project Path="Common/Common.Infrastructure/Common.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Modules/Game/">
+    <Project Path="Modules/Game/Game.Application/Game.Application.csproj" />
+    <Project Path="Modules/Game/Game.Domain/Game.Domain.csproj" />
+    <Project Path="Modules/Game/Game.Infrastructure/Game.Infrastructure.csproj" />
+    <Project Path="Modules/Game/Game.Web/Game.Web.csproj" />
+  </Folder>
+</Solution>
